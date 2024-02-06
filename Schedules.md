@@ -26,11 +26,11 @@ Enter a time using cron format: NUA uses cron format for scheduling. If you're u
 
 4. Enabling the Schedule:
 
-    New schedules are initially disabled.
-    Click the toggle switch next to the schedule to enable it.
+* New schedules are initially disabled.
+* Click the toggle switch next to the schedule to enable it.
 
 Key Points:
 
-    You can create multiple schedules for each device to customize its access times.
-    Remember to enable each schedule using the toggle switch to make it active.
-    If you need to adjust or remove schedules, you can do so from the device's information box.
+* You can create multiple schedules for each device to customize its access times.
+* Remember to enable each schedule using the toggle switch to make it active.
+* If you need to adjust or remove schedules, you can do so from the device's information box.
