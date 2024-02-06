@@ -2,7 +2,7 @@
 
 1. Accessing Your Devices:
 
-a. Go to the NUA device page by either:
+    Go to the NUA device page by either:
 
         Clicking the NUA logo.
 
