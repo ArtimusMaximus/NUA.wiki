@@ -4,7 +4,7 @@ This guide will show you how to view, block/unblock, and edit the names of your 
 1. Finding Your Devices:
 
     Head to NUA's homepage. You'll see a list of all your managed devices there.
-    If you haven't added any devices yet, you can learn how to do so in the Add New Devices section (link provided!).
+    If you haven't added any devices yet, you can learn how to do so in the [Add New Devices](Add-New-Devices) section.
 
 2. Blocking/Unblocking Devices:
 
