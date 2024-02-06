@@ -4,9 +4,9 @@
 
 Go to the NUA device page by either:
 
-Clicking the NUA logo.
+* Clicking the NUA logo.
 
-Clicking the hamburger menu and selecting "Home."
+* Clicking the hamburger menu and selecting "Home."
 
 If you don't have any devices listed, learn how to add them in the [Add New Devices](Add-New-Devices) section.
 
