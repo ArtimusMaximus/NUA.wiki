@@ -2,5 +2,5 @@ Welcome to the NUA wiki!
 
 1. [Connect to UniFi Network Device](Add-New-Devices)
 2. [Add/Browse New Devices](Add-New-Devices)
-3. [Block/Unblock Managed Devices](Manage-Devices]
+3. [Block/Unblock Managed Devices](Manage-Devices)
 4. [Schedules](Schedules)
