@@ -12,15 +12,17 @@ If you don't have any devices listed, learn how to add them in the [Add New Devi
 
 2. Selecting a Device:
 
-    Find the device you want to schedule access for.
-    Click anywhere on its box except the toggle button to expand its information box.
+Find the device you want to schedule access for.
+
+Click anywhere on its box except the toggle button to expand its information box.
 
 3. Adding a Schedule:
 
-    Click the Schedule button within the information box.
-    Enter a time using cron format: NUA uses cron format for scheduling. If you're unfamiliar with it, visit https://cron.help/ for assistance.
-    Choose Allow or Block: Select whether you want the device to be allowed or blocked at the specified time.
-    Submit the schedule: Click the Submit button to add it to the list.
+Click the Schedule button within the information box.
+
+Enter a time using cron format: NUA uses cron format for scheduling. If you're unfamiliar with it, visit https://cron.help/ for assistance.
+* Choose Allow or Block: Select whether you want the device to be allowed or blocked at the specified time.
+* Submit the schedule: Click the Submit button to add it to the list.
 
 4. Enabling the Schedule:
 
