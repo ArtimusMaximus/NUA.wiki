@@ -5,3 +5,4 @@ Welcome to the NUA wiki!
 3. [Change Name of Device in NUA](Change-Device-Name)
 3. [Block/Unblock Managed Devices](Manage-Devices)
 4. [Schedules](Schedules)
+5. [Traffic Rules](Traffic-Rules)
