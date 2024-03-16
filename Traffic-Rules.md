@@ -13,7 +13,7 @@
 7. Click "Create Rule"
 8. Navigate back to the Traffic Rules page to view your rule[s]
 
-## Import Rules from your UniFi gateway
+## Import Rules from your UniFi device
 1. From the Traffic Rules page, click Import UniFi Rules.
 2. Check the box for the rule or rules which should be imported.
 3. Click the import button to proceed with rule import.
