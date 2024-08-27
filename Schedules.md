@@ -46,3 +46,5 @@ Key Points:
 
 * You can create multiple schedules for each device to customize its access times.
 * If you need to adjust or remove schedules, you can do so from the device's information box.
+1. one
+b. bee
