@@ -17,7 +17,7 @@ This guide will show you how to locate and add devices to your NUA management li
 
 Note:
 
-    If a device doesn't have a hostname defined in UniFi, it will appear in the homepage without a name after you add it.
+    Naming will be determined by the order of these fields: hostname, oui, mac. 
 
 Additional Tips:
 
