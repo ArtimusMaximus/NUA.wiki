@@ -20,7 +20,7 @@ Click anywhere on its box except the toggle button to expand its information box
 
 Click the Schedule button within the information box.
 
-3a. Easy (Default) - Recurring
+3a. Standard (Default) - Recurring
 
 * Choose a recurring schedule (This will run repeatedly). 
 * Choose Allow or Block: Select whether you want the device to be allowed or blocked at the specified time.
@@ -28,7 +28,7 @@ Click the Schedule button within the information box.
 * Select which day[s] of the week to run the recurring schedule. 
 * Submit the schedule: Click the Submit button to add it to the list.
 
-3b. Easy - Single Event
+3b. Standard - Single Event
 
 * Choose "Single Event" (This will run one time only)
 * Choose Allow or Block: Select whether you want the device to be allowed or blocked at the specified time.
